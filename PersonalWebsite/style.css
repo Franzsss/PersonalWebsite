@@ -1,0 +1,118 @@
+
+body {
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    background-color: #121212;
+  }
+  
+  .section-title {
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+  }
+
+  .custom-nav {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 0.8rem 1rem;
+  }
+  
+  .custom-nav .nav-link {
+    color: white;
+    transition: color 0.3s;
+  }
+  
+  .custom-nav .nav-link:hover {
+    color: white;
+  }
+  
+  .hero-section {
+    height: 100vh;
+    background: url('https://source.unsplash.com/1600x900/?technology,code') no-repeat center center/cover;
+    position: relative;
+  }
+  
+  .hero-section .overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 10, 10, 0.7);
+  }
+  
+  .hero-section .content {
+    z-index: 2;
+    position: relative;
+    color: white;
+  }
+  
+  .hero-section h1 {
+    font-size: 3rem;
+    color: white;
+  }
+  
+  .hero-section p {
+    font-size: 1.2rem;
+  }
+  
+
+  .project-card {
+    background-color: black;
+    border: none;
+    transition: transform 0.3s;
+  }
+  
+  .project-card:hover {
+    transform: scale(1.05);
+    background-color: black;
+  }
+  
+  .floating-label {
+    position: relative;
+    margin-bottom: 1.5rem;
+  }
+  
+  .floating-label input,
+  .floating-label textarea {
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid white;
+    color: white;
+    padding: 0.5rem 0;
+    width: 100%;
+  }
+  
+  .floating-label label {
+    position: absolute;
+    top: 0.5rem;
+    left: 0;
+    color: white;
+    transition: all 0.3s;
+    pointer-events: none;
+  }
+  
+  .floating-label input:focus + label,
+  .floating-label textarea:focus + label,
+  .floating-label input:not(:placeholder-shown) + label,
+  .floating-label textarea:not(:placeholder-shown) + label {
+    top: -1rem;
+    font-size: 0.8rem;
+    color: white;
+  }
+  
+  .btn-custom {
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 0.5rem 1.5rem;
+    transition: background-color 0.3s;
+  }
+  
+  .btn-custom:hover {
+    background-color: white;
+  }
+  
+  footer {
+    background-color: black;
+    color: white;
+  }
+  
